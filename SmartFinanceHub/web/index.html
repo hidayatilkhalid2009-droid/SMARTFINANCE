@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartFinanceHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SmartFinanceHub</h1>
+        <p>Kelola keuangan dengan tampilan premium</p>
+
+        <input type="number" id="amount" placeholder="Masukkan nominal">
+
+        <div class="buttons">
+            <button onclick="addMoney()">Tambah Uang</button>
+            <button onclick="reduceMoney()">Kurangi Uang</button>
+        </div>
+
+        <h2>Saldo: Rp <span id="balance">0</span></h2>
+
+        <h3>Riwayat Transaksi</h3>
+        <ul id="history"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
